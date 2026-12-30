@@ -11,16 +11,6 @@ A standalone desktop application that automates **Tally Purchase Register vs. GS
 
 ## Screenshots
 
-### 1. Upload & Column Mapping
-[ScreenShots/4. Both File Uploaded.png)
-
-### 2. Reconciliation Dashboard
-[Dashboard](screenshots/02_dashboard.png)
-
-### 3. Reconciled Excel Output
-[Excel Output](screenshots/03_excel_output.png)
-
----
 
 ## Problem Statement
 
