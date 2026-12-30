@@ -10,7 +10,7 @@ A standalone desktop application that automates **Tally Purchase Register vs. GS
 ---
 
 ## Screenshots
-ScreenShots
+[ScreenShots](https://github.com/Kaushal88177/gst-itc-reconciliation-tool_with_dashboard/tree/main/ScreenShots)
 
 ## Problem Statement
 
@@ -108,7 +108,7 @@ This tool automates the complete workflow: **Upload → Map Columns → Reconcil
 ## Author
 
 **Name: Kaushal Verma** — Finance Data Analyst
-- LinkedIn: linkedin.com/in/kaushal-verma-0059bb277
-- GitHub: github.com/Kaushal88177
+- LinkedIn: (linkedin.com/in/kaushal-verma-0059bb277)
+- GitHub: (github.com/Kaushal88177)
 
 *Built from hands-on GST compliance experience (GSTR-1, GSTR-3B, GSTR-2A/2B reconciliation) combined with Python automation.*
