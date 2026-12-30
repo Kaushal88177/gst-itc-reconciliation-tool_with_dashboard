@@ -10,7 +10,7 @@ A standalone desktop application that automates **Tally Purchase Register vs. GS
 ---
 
 ## Screenshots
-
+ScreenShots
 
 ## Problem Statement
 
