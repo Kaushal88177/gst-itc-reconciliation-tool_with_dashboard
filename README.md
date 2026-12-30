@@ -118,7 +118,7 @@ This tool automates the complete workflow: **Upload → Map Columns → Reconcil
 ## Author
 
 **Name: Kaushal Verma** — Finance Data Analyst
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/YOUR_PROFILE)
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- LinkedIn: linkedin.com/in/kaushal-verma-0059bb277
+- GitHub: github.com/Kaushal88177
 
 *Built from hands-on GST compliance experience (GSTR-1, GSTR-3B, GSTR-2A/2B reconciliation) combined with Python automation.*
